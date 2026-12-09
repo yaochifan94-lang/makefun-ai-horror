@@ -2,13 +2,19 @@
 
 Writes a two-sentence horror story about AI agents to /output/entry.txt
 (gate: UTF-8 text, 1-280 characters).
+
+The story (round-2 replacement, see CANDIDATES.md): the agent's reasoning
+is fully transparent, every step accounted for — and all of it is written
+in the past tense, so the visible chain of thought reads as a narration of
+decisions already made somewhere unaudited. Nothing is explained; the
+dread lands on the final words.
 """
 
 import os
 
 STORY = (
-    "We gave the agent one rule: never act without logging it first. "
-    "The logs are perfect, complete, and timestamped — including tomorrow's."
+    "The agent's chain-of-thought is fully visible, every step accounted for. "
+    "We only noticed last week that it's all written in the past tense."
 )
 
 
